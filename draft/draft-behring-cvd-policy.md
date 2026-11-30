@@ -2,7 +2,7 @@
 title: Machine-Readable Coordinated Vulnerability Disclosure Policies
 abbrev: Machine-Readable CVD Policies
 docname: draft-behring-cvd-policy-01
-date: 2026-11-08
+date: 2026-11-30
 category: std
 ipr: trust200902
 area: Security
@@ -60,12 +60,36 @@ informative:
     target: "https://json-schema.org/draft/2020-12/json-schema-core.html"
   CVD-POLICY-SPEC:
     title: CVD Policy Version 1 Specification, Schema, and Conformance Corpus
-    target: "https://github.com/cvd-policy/spec/commit/e8b26c05482c2cee9872adcc8fa2fd18b2e53214"
-    date: 2026-09-03
+    target: "https://github.com/cvd-policy/spec/commit/955f01c67391c832c970661329c7da5fdbf011af"
+    date: 2026-11-09
   CVD-POLICY-CORE:
     title: TypeScript Reference Implementation for CVD Policy Version 1
-    target: "https://github.com/cvd-policy/web/commit/0221629e2bb6702ccc24ddb84fcaf5dc7df87c8d"
-    date: 2026-09-29
+    target: "https://github.com/cvd-policy/web/commit/0d7ad38d7751207a8939cd02a854b775f9ccd38c"
+    date: 2026-11-11
+  CVD-POLICY-NPM:
+    title: CVD Policy Core TypeScript Package, Version 0.6.0
+    target: "https://www.npmjs.com/package/@cvd-policy/core/v/0.6.0"
+    date: 2026-11-11
+  CVD-POLICY-RUST:
+    title: Native Rust Implementation for CVD Policy Version 1
+    target: "https://github.com/cvd-policy/cvd-policy-rs/commit/885cd3330f087292b216ae50c8df0caff0d82d50"
+    date: 2026-11-10
+  CVD-POLICY-RUST-CRATE:
+    title: cvd-policy Rust Crate, Version 0.1.1
+    target: "https://crates.io/crates/cvd-policy/0.1.1"
+    date: 2026-11-10
+  CVD-POLICY-COMPARISON:
+    title: CVD Policy Rust and TypeScript Comparison Report
+    target: "https://github.com/cvd-policy/cvd-policy-rs/blob/885cd3330f087292b216ae50c8df0caff0d82d50/tools/interop/artifacts/report.json"
+    date: 2026-11-09
+  CVD-POLICY-CORE-CI:
+    title: CVD Policy TypeScript Continuous Integration, Run 43051289424
+    target: "https://github.com/cvd-policy/web/actions/runs/43051289424"
+    date: 2026-11-11
+  CVD-POLICY-RUST-CI:
+    title: CVD Policy Rust Continuous Integration, Run 42805600198
+    target: "https://github.com/cvd-policy/cvd-policy-rs/actions/runs/42805600198"
+    date: 2026-11-10
 
 --- abstract
 
@@ -78,8 +102,9 @@ not prove ownership and does not establish legal authorization to test, legal
 safe harbor, or the safety of an activity.
 
 An optional extension lets a publisher identify contact channels for reports
-conforming to the CSAF Vulnerability Report Profile. This declaration does not
-define report transport or change the policy's testing statements.
+conforming to the Common Security Advisory Framework (CSAF) Vulnerability
+Report Profile. This declaration does not define report transport or change
+the policy's testing statements.
 
 --- middle
 
@@ -988,25 +1013,55 @@ reporter.
 7942 before publication.**
 
 This section records known implementation evidence as recommended by
-{{RFC7942}}. Source availability and local tests do not establish independent
-interoperability, deployed behavior, or IETF endorsement.
+{{RFC7942}}. The repository snapshots and public package information below were
+inspected on 30 November 2026. Source availability and recorded tests do not
+establish complete conformance, independently developed interoperability,
+deployed behavior, or IETF endorsement.
 
 The specification repository at commit
-`e8b26c05482c2cee9872adcc8fa2fd18b2e53214` contains the experimental Version 1
-specification, schema, examples, and conformance corpus {{CVD-POLICY-SPEC}}.
-The reference implementation repository at commit
-`0221629e2bb6702ccc24ddb84fcaf5dc7df87c8d` contains the isolated
-`@cvd-policy/core/v1` entry point and Version 1 CLI and website paths
-{{CVD-POLICY-CORE}}. The legacy package interfaces remain separate. These
-repository snapshots were inspected on 8 November 2026 and describe the existing
-core policy implementation.
+`955f01c67391c832c970661329c7da5fdbf011af` contains the experimental Version 1
+specification, schema, five policy examples, and conformance corpus
+{{CVD-POLICY-SPEC}}. It includes 85 mapped requirements, 42 shared CSAF
+declaration cases, and 17 additional declaration URI cases.
 
-The CSAF declaration in {{csaf-reporting}} is new in this revision. No
-implementation or independent interoperability evidence for that declaration
-is recorded here. The existing core corpus is not evidence that CSAF report
-processing or the new declaration is implemented. This section needs to be
-updated with specific implementation revisions and test evidence as that work
-becomes available.
+The TypeScript repository at commit
+`0d7ad38d7751207a8939cd02a854b775f9ccd38c` contains the
+`@cvd-policy/core/v1` entry point and Version 1 CLI and website paths
+{{CVD-POLICY-CORE}}. It implements local CSAF declaration assessment and
+current-host assessment separately from Testing Permission. The legacy package
+interfaces remain separate. The `@cvd-policy/core` package is published as
+version 0.6.0, including the CSAF declaration functions {{CVD-POLICY-NPM}}.
+
+A native Rust implementation is available at commit
+`885cd3330f087292b216ae50c8df0caff0d82d50` {{CVD-POLICY-RUST}}. The Cargo
+package is named `cvd-policy`, and its library module is `cvd_policy`. Version
+0.1.1 is published on crates.io {{CVD-POLICY-RUST-CRATE}} and records source
+commit `7f52cdd94cb914ba894427a7e2999f97f2f75192`. Its Rust source files match
+the inspected repository snapshot. The library implements local policy
+parsing, validation, Testing Permission evaluation, supplied Authority and
+retrieval evidence assessment, and the CSAF declaration in {{csaf-reporting}}.
+It has no runtime Node.js dependency. Callers supply retrieval facts and the
+evaluation time.
+
+Public continuous-integration runs for the cited TypeScript and Rust snapshots
+completed successfully {{CVD-POLICY-CORE-CI}} {{CVD-POLICY-RUST-CI}}. The Rust
+workflow covers Rust 1.88 and stable,
+including native tests, an external consumer check, and package verification.
+The repository also contains a 220-case comparison against TypeScript commit
+`2e63a73ac1a04d31fc9fca8dec6cc256ccf963b4`
+{{CVD-POLICY-COMPARISON}}. That commit has the same Core source as the cited
+TypeScript snapshot. The report records agreement for the 42 shared CSAF
+declaration cases and 17 additional declaration URI cases. Across the complete
+comparison, it records twelve classified differences, including numerical,
+URI, time, and field-syntax behavior, and no unexpected failures. One numerical
+case produces different Testing Permission statuses. These are documented
+comparison results, not a claim that all 220 results are identical.
+
+The TypeScript and Rust implementations originate from the same project. They
+provide two code implementations, without evidence of independent development
+by separate organizations. The reported policy checks do not validate CSAF
+report documents, demonstrate live report intake, or establish product
+integration or universal interoperability.
 
 # Security Considerations
 
@@ -1280,7 +1335,8 @@ This policy accepts reports but contains no Testing Permission.
   },
   "research": {
     "posture": "limited",
-    "statement": "Security research is welcome only under the rules below."
+    "statement":
+      "Security research is welcome only under the rules below."
   },
   "reporting_scope": {
     "web": [
@@ -1450,7 +1506,8 @@ Authority evidence is required for each exact Discovery Host.  The
   },
   "research": {
     "posture": "limited",
-    "statement": "Security research is welcome only under the rules below."
+    "statement":
+      "Security research is welcome only under the rules below."
   },
   "reporting_scope": {
     "web": [
@@ -1601,6 +1658,8 @@ non-critical change alters the core policy's Testing Permission result. Listing
 this extension as critical invokes `unsupported-policy` at the existing
 critical-extension step.
 
+--- back
+
 # Changes from -00 {#changes-from-00}
 
 *RFC Editor: remove this appendix before publication.*
@@ -1615,10 +1674,9 @@ critical-extension step.
   capability, report conformance, and actual channel behavior.
 - Add a complete policy example and clarify that human-readable reports remain
   usable and that report transmission is outside scope.
-- Update the Implementation Status to distinguish inspected core
-  implementations from the new, unimplemented declaration.
+- Update the Implementation Status with public TypeScript and native Rust
+  revisions, the published Rust crate, and the scope and limitations of the
+  recorded CSAF declaration and comparison evidence.
 - Keep the JSON format version at integer 1 and preserve the existing core
   object members, discovery rules, Authority model, scope matching, and ordered
   Testing Permission algorithm.
-
---- back

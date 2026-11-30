@@ -10,6 +10,10 @@ Internet-Draft `draft-behring-cvd-policy-01` (local canonical source:
 the proposed field name and media type may still change. It has no
 package-version relationship to npm 1.x.
 
+The individual Draft -01 was published on 30 November 2026:
+[published RFCXML](https://www.ietf.org/archive/id/draft-behring-cvd-policy-01.xml)
+and [Datatracker record](https://datatracker.ietf.org/doc/draft-behring-cvd-policy/).
+
 **Licence: CC0-1.0.** Copy it, quote it, host it, change it. No attribution
 required.
 

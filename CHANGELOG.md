@@ -2,10 +2,12 @@
 
 ## Unreleased — Version 1 pre-standard candidate
 
-- Advances the individual Internet-Draft source to revision -01, adding an
-  optional declaration of CSAF 2.1 CSD04 Profile 9 reporting channels. This
-  records local declaration implementation checks, but does not claim CSAF
-  report processing or independent interoperability.
+- Records the publication of individual Internet-Draft
+  [revision -01](https://www.ietf.org/archive/id/draft-behring-cvd-policy-01.xml)
+  on 30 November 2026 ([Datatracker](https://datatracker.ietf.org/doc/draft-behring-cvd-policy/)).
+  The revision adds an optional declaration of CSAF 2.1 CSD04 Profile 9
+  reporting channels. It records local declaration implementation checks,
+  but does not claim CSAF report processing or independent interoperability.
 - Keeps the JSON format version at 1 and leaves published 0.x formats, legacy
   examples, package versions, and the report-0.1 profile unchanged.
 - Adds an isolated V1 specification, schema, examples, corpus, security.txt and

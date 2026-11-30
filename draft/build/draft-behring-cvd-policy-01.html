@@ -16,26 +16,27 @@ complements  security.txt  and human-readable policy documents.  A policy does
 not prove ownership and does not establish legal authorization to test, legal
 safe harbor, or the safety of an activity.
        An optional extension lets a publisher identify contact channels for reports
-conforming to the CSAF Vulnerability Report Profile. This declaration does not
-define report transport or change the policy's testing statements.
+conforming to the Common Security Advisory Framework (CSAF) Vulnerability
+Report Profile. This declaration does not define report transport or change
+the policy's testing statements.
     " name="description">
 <meta content="xml2rfc 3.34.0" name="generator">
 <meta content="Internet-Draft" name="keyword">
 <meta content="draft-behring-cvd-policy-01" name="ietf.draft">
 <!-- Generator version information:
   xml2rfc 3.34.0
-    Python 3.13.13
-    ConfigArgParse 1.9.0
+    Python 3.12.14
+    ConfigArgParse 1.10.2
     google-i18n-address 3.1.1
     intervaltree 3.2.1
     Jinja2 3.1.6
-    lxml 6.1.3
+    lxml 6.2.1
     natsort 8.4.0
-    platformdirs 4.14.5
+    platformdirs 4.14.9
     pycountry 26.2.16
-    PyYAML 6.0.3
+    PyYAML 6.0.4
     requests 2.34.2
-    wcwidth 0.9.4
+    wcwidth 0.9.5
 -->
 <link href="draft-behring-cvd-policy-01.xml" rel="alternate" type="application/rfc+xml">
 <link href="#copyright" rel="license">
@@ -1230,7 +1231,7 @@ li > p:last-of-type:only-child {
 </tr></thead>
 <tfoot><tr>
 <td class="left">Behring &amp; Berg</td>
-<td class="center">Expires 12 May 2027</td>
+<td class="center">Expires 3 June 2027</td>
 <td class="right">[Page]</td>
 </tr></tfoot>
 </table>
@@ -1243,12 +1244,12 @@ li > p:last-of-type:only-child {
 <dd class="internet-draft">draft-behring-cvd-policy-01</dd>
 <dt class="label-published">Published:</dt>
 <dd class="published">
-<time datetime="2026-11-08" class="published">8 November 2026</time>
+<time datetime="2026-11-30" class="published">30 November 2026</time>
     </dd>
 <dt class="label-intended-status">Intended Status:</dt>
 <dd class="intended-status">Standards Track</dd>
 <dt class="label-expires">Expires:</dt>
-<dd class="expires"><time datetime="2027-05-12">12 May 2027</time></dd>
+<dd class="expires"><time datetime="2027-06-03">3 June 2027</time></dd>
 <dt class="label-authors">Authors:</dt>
 <dd class="authors">
 <div class="author">
@@ -1273,8 +1274,9 @@ complements <code>security.txt</code> and human-readable policy documents.  A po
 not prove ownership and does not establish legal authorization to test, legal
 safe harbor, or the safety of an activity.<a href="#section-abstract-1" class="pilcrow">¶</a></p>
 <p id="section-abstract-2">An optional extension lets a publisher identify contact channels for reports
-conforming to the CSAF Vulnerability Report Profile. This declaration does not
-define report transport or change the policy's testing statements.<a href="#section-abstract-2" class="pilcrow">¶</a></p>
+conforming to the Common Security Advisory Framework (CSAF) Vulnerability
+Report Profile. This declaration does not define report transport or change
+the policy's testing statements.<a href="#section-abstract-2" class="pilcrow">¶</a></p>
 </section>
 <div id="status-of-memo">
 <section id="section-boilerplate.1">
@@ -1295,7 +1297,7 @@ define report transport or change the policy's testing statements.<a href="#sect
         time. It is inappropriate to use Internet-Drafts as reference
         material or to cite them other than as "work in progress."<a href="#section-boilerplate.1-3" class="pilcrow">¶</a></p>
 <p id="section-boilerplate.1-4">
-        This Internet-Draft will expire on 12 May 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
+        This Internet-Draft will expire on 3 June 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="copyright">
@@ -1452,21 +1454,21 @@ define report transport or change the policy's testing statements.<a href="#sect
             </ul>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.19">
-            <p id="section-toc.1-1.19.1"><a href="#section-19" class="auto internal xref">19</a>. <a href="#name-changes-from-00" class="internal xref">Changes from -00</a></p>
-</li>
-          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.20">
-            <p id="section-toc.1-1.20.1"><a href="#section-20" class="auto internal xref">20</a>. <a href="#name-references" class="internal xref">References</a></p>
+            <p id="section-toc.1-1.19.1"><a href="#section-19" class="auto internal xref">19</a>. <a href="#name-references" class="internal xref">References</a></p>
 <ul class="compact toc ulBare ulEmpty">
-<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.20.2.1">
-                <p id="section-toc.1-1.20.2.1.1"><a href="#section-20.1" class="auto internal xref">20.1</a>.  <a href="#name-normative-references" class="internal xref">Normative References</a></p>
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.19.2.1">
+                <p id="section-toc.1-1.19.2.1.1"><a href="#section-19.1" class="auto internal xref">19.1</a>.  <a href="#name-normative-references" class="internal xref">Normative References</a></p>
 </li>
-              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.20.2.2">
-                <p id="section-toc.1-1.20.2.2.1"><a href="#section-20.2" class="auto internal xref">20.2</a>.  <a href="#name-informative-references" class="internal xref">Informative References</a></p>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.19.2.2">
+                <p id="section-toc.1-1.19.2.2.1"><a href="#section-19.2" class="auto internal xref">19.2</a>.  <a href="#name-informative-references" class="internal xref">Informative References</a></p>
 </li>
             </ul>
 </li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.20">
+            <p id="section-toc.1-1.20.1"><a href="#appendix-A" class="auto internal xref">Appendix A</a>.  <a href="#name-changes-from-00" class="internal xref">Changes from -00</a></p>
+</li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.21">
-            <p id="section-toc.1-1.21.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-authors-addresses" class="internal xref">Authors' Addresses</a></p>
+            <p id="section-toc.1-1.21.1"><a href="#appendix-B" class="auto internal xref"></a><a href="#name-authors-addresses" class="internal xref">Authors' Addresses</a></p>
 </li>
         </ul>
 </nav>
@@ -2481,23 +2483,50 @@ reporter.<a href="#section-13-3" class="pilcrow">¶</a></p>
 <p id="section-14-1"><strong>RFC Editor: remove this entire section and the informative reference to RFC
 7942 before publication.</strong><a href="#section-14-1" class="pilcrow">¶</a></p>
 <p id="section-14-2">This section records known implementation evidence as recommended by
-<span>[<a href="#RFC7942" class="cite xref">RFC7942</a>]</span>. Source availability and local tests do not establish independent
-interoperability, deployed behavior, or IETF endorsement.<a href="#section-14-2" class="pilcrow">¶</a></p>
+<span>[<a href="#RFC7942" class="cite xref">RFC7942</a>]</span>. The repository snapshots and public package information below were
+inspected on 30 November 2026. Source availability and recorded tests do not
+establish complete conformance, independently developed interoperability,
+deployed behavior, or IETF endorsement.<a href="#section-14-2" class="pilcrow">¶</a></p>
 <p id="section-14-3">The specification repository at commit
-<code>e8b26c05482c2cee9872adcc8fa2fd18b2e53214</code> contains the experimental Version 1
-specification, schema, examples, and conformance corpus <span>[<a href="#CVD-POLICY-SPEC" class="cite xref">CVD-POLICY-SPEC</a>]</span>.
-The reference implementation repository at commit
-<code>0221629e2bb6702ccc24ddb84fcaf5dc7df87c8d</code> contains the isolated
+<code>955f01c67391c832c970661329c7da5fdbf011af</code> contains the experimental Version 1
+specification, schema, five policy examples, and conformance corpus
+<span>[<a href="#CVD-POLICY-SPEC" class="cite xref">CVD-POLICY-SPEC</a>]</span>. It includes 85 mapped requirements, 42 shared CSAF
+declaration cases, and 17 additional declaration URI cases.<a href="#section-14-3" class="pilcrow">¶</a></p>
+<p id="section-14-4">The TypeScript repository at commit
+<code>0d7ad38d7751207a8939cd02a854b775f9ccd38c</code> contains the
 <code>@cvd-policy/core/v1</code> entry point and Version 1 CLI and website paths
-<span>[<a href="#CVD-POLICY-CORE" class="cite xref">CVD-POLICY-CORE</a>]</span>. The legacy package interfaces remain separate. These
-repository snapshots were inspected on 8 November 2026 and describe the existing
-core policy implementation.<a href="#section-14-3" class="pilcrow">¶</a></p>
-<p id="section-14-4">The CSAF declaration in <a href="#csaf-reporting" class="auto internal xref">Section 8.11.1</a> is new in this revision. No
-implementation or independent interoperability evidence for that declaration
-is recorded here. The existing core corpus is not evidence that CSAF report
-processing or the new declaration is implemented. This section needs to be
-updated with specific implementation revisions and test evidence as that work
-becomes available.<a href="#section-14-4" class="pilcrow">¶</a></p>
+<span>[<a href="#CVD-POLICY-CORE" class="cite xref">CVD-POLICY-CORE</a>]</span>. It implements local CSAF declaration assessment and
+current-host assessment separately from Testing Permission. The legacy package
+interfaces remain separate. The <code>@cvd-policy/core</code> package is published as
+version 0.6.0, including the CSAF declaration functions <span>[<a href="#CVD-POLICY-NPM" class="cite xref">CVD-POLICY-NPM</a>]</span>.<a href="#section-14-4" class="pilcrow">¶</a></p>
+<p id="section-14-5">A native Rust implementation is available at commit
+<code>885cd3330f087292b216ae50c8df0caff0d82d50</code> <span>[<a href="#CVD-POLICY-RUST" class="cite xref">CVD-POLICY-RUST</a>]</span>. The Cargo
+package is named <code>cvd-policy</code>, and its library module is <code>cvd_policy</code>. Version
+0.1.1 is published on crates.io <span>[<a href="#CVD-POLICY-RUST-CRATE" class="cite xref">CVD-POLICY-RUST-CRATE</a>]</span> and records source
+commit <code>7f52cdd94cb914ba894427a7e2999f97f2f75192</code>. Its Rust source files match
+the inspected repository snapshot. The library implements local policy
+parsing, validation, Testing Permission evaluation, supplied Authority and
+retrieval evidence assessment, and the CSAF declaration in <a href="#csaf-reporting" class="auto internal xref">Section 8.11.1</a>.
+It has no runtime Node.js dependency. Callers supply retrieval facts and the
+evaluation time.<a href="#section-14-5" class="pilcrow">¶</a></p>
+<p id="section-14-6">Public continuous-integration runs for the cited TypeScript and Rust snapshots
+completed successfully <span>[<a href="#CVD-POLICY-CORE-CI" class="cite xref">CVD-POLICY-CORE-CI</a>]</span> <span>[<a href="#CVD-POLICY-RUST-CI" class="cite xref">CVD-POLICY-RUST-CI</a>]</span>. The Rust
+workflow covers Rust 1.88 and stable,
+including native tests, an external consumer check, and package verification.
+The repository also contains a 220-case comparison against TypeScript commit
+<code>2e63a73ac1a04d31fc9fca8dec6cc256ccf963b4</code>
+        <span>[<a href="#CVD-POLICY-COMPARISON" class="cite xref">CVD-POLICY-COMPARISON</a>]</span>. That commit has the same Core source as the cited
+TypeScript snapshot. The report records agreement for the 42 shared CSAF
+declaration cases and 17 additional declaration URI cases. Across the complete
+comparison, it records twelve classified differences, including numerical,
+URI, time, and field-syntax behavior, and no unexpected failures. One numerical
+case produces different Testing Permission statuses. These are documented
+comparison results, not a claim that all 220 results are identical.<a href="#section-14-6" class="pilcrow">¶</a></p>
+<p id="section-14-7">The TypeScript and Rust implementations originate from the same project. They
+provide two code implementations, without evidence of independent development
+by separate organizations. The reported policy checks do not validate CSAF
+report documents, demonstrate live report intake, or establish product
+integration or universal interoperability.<a href="#section-14-7" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="security-considerations">
@@ -2832,7 +2861,8 @@ changes presentation only.<a href="#section-18-1" class="pilcrow">¶</a></p>
   },
   "research": {
     "posture": "limited",
-    "statement": "Security research is welcome only under the rules below."
+    "statement":
+      "Security research is welcome only under the rules below."
   },
   "reporting_scope": {
     "web": [
@@ -3010,7 +3040,8 @@ Authority evidence is required for each exact Discovery Host.  The
   },
   "research": {
     "posture": "limited",
-    "statement": "Security research is welcome only under the rules below."
+    "statement":
+      "Security research is welcome only under the rules below."
   },
   "reporting_scope": {
     "web": [
@@ -3163,54 +3194,15 @@ critical-extension step.<a href="#section-18.6-4" class="pilcrow">¶</a></p>
 </div>
 </section>
 </div>
-<div id="changes-from-00">
-<section id="section-19">
-      <h2 id="name-changes-from-00">
-<a href="#section-19" class="section-number selfRef">19. </a><a href="#name-changes-from-00" class="section-name selfRef">Changes from -00</a>
-      </h2>
-<p id="section-19-1"><em>RFC Editor: remove this appendix before publication.</em><a href="#section-19-1" class="pilcrow">¶</a></p>
-<ul class="normal">
-<li class="normal" id="section-19-2.1">
-          <p id="section-19-2.1.1">Add an optional, non-critical CSAF Vulnerability Report declaration for
-explicitly named contact channels.<a href="#section-19-2.1.1" class="pilcrow">¶</a></p>
-</li>
-        <li class="normal" id="section-19-2.2">
-          <p id="section-19-2.2.1">Pin the one supported report-format binding to CSAF 2.1 CSD04 and identify its
-work-in-progress status.<a href="#section-19-2.2.1" class="pilcrow">¶</a></p>
-</li>
-        <li class="normal" id="section-19-2.3">
-          <p id="section-19-2.3.1">Define declaration data, atomic assessment, unsupported critical use, and the
-separation from core policy and Testing Permission results.<a href="#section-19-2.3.1" class="pilcrow">¶</a></p>
-</li>
-        <li class="normal" id="section-19-2.4">
-          <p id="section-19-2.4.1">Clarify the distinction between policy discovery, a declared receiving
-capability, report conformance, and actual channel behavior.<a href="#section-19-2.4.1" class="pilcrow">¶</a></p>
-</li>
-        <li class="normal" id="section-19-2.5">
-          <p id="section-19-2.5.1">Add a complete policy example and clarify that human-readable reports remain
-usable and that report transmission is outside scope.<a href="#section-19-2.5.1" class="pilcrow">¶</a></p>
-</li>
-        <li class="normal" id="section-19-2.6">
-          <p id="section-19-2.6.1">Update the Implementation Status to distinguish inspected core
-implementations from the new, unimplemented declaration.<a href="#section-19-2.6.1" class="pilcrow">¶</a></p>
-</li>
-        <li class="normal" id="section-19-2.7">
-          <p id="section-19-2.7.1">Keep the JSON format version at integer 1 and preserve the existing core
-object members, discovery rules, Authority model, scope matching, and ordered
-Testing Permission algorithm.<a href="#section-19-2.7.1" class="pilcrow">¶</a></p>
-</li>
-      </ul>
-</section>
-</div>
 <div id="sec-combined-references">
-<section id="section-20">
+<section id="section-19">
       <h2 id="name-references">
-<a href="#section-20" class="section-number selfRef">20. </a><a href="#name-references" class="section-name selfRef">References</a>
+<a href="#section-19" class="section-number selfRef">19. </a><a href="#name-references" class="section-name selfRef">References</a>
       </h2>
 <div id="sec-normative-references">
-<section id="section-20.1">
+<section id="section-19.1">
         <h3 id="name-normative-references">
-<a href="#section-20.1" class="section-number selfRef">20.1. </a><a href="#name-normative-references" class="section-name selfRef">Normative References</a>
+<a href="#section-19.1" class="section-number selfRef">19.1. </a><a href="#name-normative-references" class="section-name selfRef">Normative References</a>
         </h3>
 <dl class="references">
 <dt id="CSAF-2.1-CSD04">[CSAF-2.1-CSD04]</dt>
@@ -3273,18 +3265,42 @@ Testing Permission algorithm.<a href="#section-19-2.7.1" class="pilcrow">¶</a><
 </section>
 </div>
 <div id="sec-informative-references">
-<section id="section-20.2">
+<section id="section-19.2">
         <h3 id="name-informative-references">
-<a href="#section-20.2" class="section-number selfRef">20.2. </a><a href="#name-informative-references" class="section-name selfRef">Informative References</a>
+<a href="#section-19.2" class="section-number selfRef">19.2. </a><a href="#name-informative-references" class="section-name selfRef">Informative References</a>
         </h3>
 <dl class="references">
+<dt id="CVD-POLICY-COMPARISON">[CVD-POLICY-COMPARISON]</dt>
+        <dd>
+<span class="refTitle">"CVD Policy Rust and TypeScript Comparison Report"</span>, <time datetime="2026-11-09" class="refDate">9 November 2026</time>, <span>&lt;<a href="https://github.com/cvd-policy/cvd-policy-rs/blob/885cd3330f087292b216ae50c8df0caff0d82d50/tools/interop/artifacts/report.json">https://github.com/cvd-policy/cvd-policy-rs/blob/885cd3330f087292b216ae50c8df0caff0d82d50/tools/interop/artifacts/report.json</a>&gt;</span>. </dd>
+<dd class="break"></dd>
 <dt id="CVD-POLICY-CORE">[CVD-POLICY-CORE]</dt>
         <dd>
-<span class="refTitle">"TypeScript Reference Implementation for CVD Policy Version 1"</span>, <time datetime="2026-09-29" class="refDate">29 September 2026</time>, <span>&lt;<a href="https://github.com/cvd-policy/web/commit/0221629e2bb6702ccc24ddb84fcaf5dc7df87c8d">https://github.com/cvd-policy/web/commit/0221629e2bb6702ccc24ddb84fcaf5dc7df87c8d</a>&gt;</span>. </dd>
+<span class="refTitle">"TypeScript Reference Implementation for CVD Policy Version 1"</span>, <time datetime="2026-11-11" class="refDate">11 November 2026</time>, <span>&lt;<a href="https://github.com/cvd-policy/web/commit/0d7ad38d7751207a8939cd02a854b775f9ccd38c">https://github.com/cvd-policy/web/commit/0d7ad38d7751207a8939cd02a854b775f9ccd38c</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="CVD-POLICY-CORE-CI">[CVD-POLICY-CORE-CI]</dt>
+        <dd>
+<span class="refTitle">"CVD Policy TypeScript Continuous Integration, Run 43051289424"</span>, <time datetime="2026-11-11" class="refDate">11 November 2026</time>, <span>&lt;<a href="https://github.com/cvd-policy/web/actions/runs/43051289424">https://github.com/cvd-policy/web/actions/runs/43051289424</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="CVD-POLICY-NPM">[CVD-POLICY-NPM]</dt>
+        <dd>
+<span class="refTitle">"CVD Policy Core TypeScript Package, Version 0.6.0"</span>, <time datetime="2026-11-11" class="refDate">11 November 2026</time>, <span>&lt;<a href="https://www.npmjs.com/package/@cvd-policy/core/v/0.6.0">https://www.npmjs.com/package/@cvd-policy/core/v/0.6.0</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="CVD-POLICY-RUST">[CVD-POLICY-RUST]</dt>
+        <dd>
+<span class="refTitle">"Native Rust Implementation for CVD Policy Version 1"</span>, <time datetime="2026-11-10" class="refDate">10 November 2026</time>, <span>&lt;<a href="https://github.com/cvd-policy/cvd-policy-rs/commit/885cd3330f087292b216ae50c8df0caff0d82d50">https://github.com/cvd-policy/cvd-policy-rs/commit/885cd3330f087292b216ae50c8df0caff0d82d50</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="CVD-POLICY-RUST-CI">[CVD-POLICY-RUST-CI]</dt>
+        <dd>
+<span class="refTitle">"CVD Policy Rust Continuous Integration, Run 42805600198"</span>, <time datetime="2026-11-10" class="refDate">10 November 2026</time>, <span>&lt;<a href="https://github.com/cvd-policy/cvd-policy-rs/actions/runs/42805600198">https://github.com/cvd-policy/cvd-policy-rs/actions/runs/42805600198</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="CVD-POLICY-RUST-CRATE">[CVD-POLICY-RUST-CRATE]</dt>
+        <dd>
+<span class="refTitle">"cvd-policy Rust Crate, Version 0.1.1"</span>, <time datetime="2026-11-10" class="refDate">10 November 2026</time>, <span>&lt;<a href="https://crates.io/crates/cvd-policy/0.1.1">https://crates.io/crates/cvd-policy/0.1.1</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="CVD-POLICY-SPEC">[CVD-POLICY-SPEC]</dt>
         <dd>
-<span class="refTitle">"CVD Policy Version 1 Specification, Schema, and Conformance Corpus"</span>, <time datetime="2026-09-03" class="refDate">3 September 2026</time>, <span>&lt;<a href="https://github.com/cvd-policy/spec/commit/e8b26c05482c2cee9872adcc8fa2fd18b2e53214">https://github.com/cvd-policy/spec/commit/e8b26c05482c2cee9872adcc8fa2fd18b2e53214</a>&gt;</span>. </dd>
+<span class="refTitle">"CVD Policy Version 1 Specification, Schema, and Conformance Corpus"</span>, <time datetime="2026-11-09" class="refDate">9 November 2026</time>, <span>&lt;<a href="https://github.com/cvd-policy/spec/commit/955f01c67391c832c970661329c7da5fdbf011af">https://github.com/cvd-policy/spec/commit/955f01c67391c832c970661329c7da5fdbf011af</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="JSON-SCHEMA-2020-12">[JSON-SCHEMA-2020-12]</dt>
         <dd>
@@ -3307,8 +3323,48 @@ Testing Permission algorithm.<a href="#section-19-2.7.1" class="pilcrow">¶</a><
 </div>
 </section>
 </div>
-<div id="authors-addresses">
+<div id="changes-from-00">
 <section id="appendix-A">
+      <h2 id="name-changes-from-00">
+<a href="#appendix-A" class="section-number selfRef">Appendix A. </a><a href="#name-changes-from-00" class="section-name selfRef">Changes from -00</a>
+      </h2>
+<p id="appendix-A-1"><em>RFC Editor: remove this appendix before publication.</em><a href="#appendix-A-1" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="appendix-A-2.1">
+          <p id="appendix-A-2.1.1">Add an optional, non-critical CSAF Vulnerability Report declaration for
+explicitly named contact channels.<a href="#appendix-A-2.1.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="appendix-A-2.2">
+          <p id="appendix-A-2.2.1">Pin the one supported report-format binding to CSAF 2.1 CSD04 and identify its
+work-in-progress status.<a href="#appendix-A-2.2.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="appendix-A-2.3">
+          <p id="appendix-A-2.3.1">Define declaration data, atomic assessment, unsupported critical use, and the
+separation from core policy and Testing Permission results.<a href="#appendix-A-2.3.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="appendix-A-2.4">
+          <p id="appendix-A-2.4.1">Clarify the distinction between policy discovery, a declared receiving
+capability, report conformance, and actual channel behavior.<a href="#appendix-A-2.4.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="appendix-A-2.5">
+          <p id="appendix-A-2.5.1">Add a complete policy example and clarify that human-readable reports remain
+usable and that report transmission is outside scope.<a href="#appendix-A-2.5.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="appendix-A-2.6">
+          <p id="appendix-A-2.6.1">Update the Implementation Status with public TypeScript and native Rust
+revisions, the published Rust crate, and the scope and limitations of the
+recorded CSAF declaration and comparison evidence.<a href="#appendix-A-2.6.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="appendix-A-2.7">
+          <p id="appendix-A-2.7.1">Keep the JSON format version at integer 1 and preserve the existing core
+object members, discovery rules, Authority model, scope matching, and ordered
+Testing Permission algorithm.<a href="#appendix-A-2.7.1" class="pilcrow">¶</a></p>
+</li>
+      </ul>
+</section>
+</div>
+<div id="authors-addresses">
+<section id="appendix-B">
       <h2 id="name-authors-addresses">
 <a href="#name-authors-addresses" class="section-name selfRef">Authors' Addresses</a>
       </h2>

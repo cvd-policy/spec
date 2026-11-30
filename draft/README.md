@@ -5,6 +5,12 @@
 text and HTML under `build/`. The generated files are committed for review,
 but this Markdown file remains the only canonical source.
 
+Revision -01 was published on 30 November 2026. See the
+[published RFCXML](https://www.ietf.org/archive/id/draft-behring-cvd-policy-01.xml)
+and the [Datatracker record](https://datatracker.ietf.org/doc/draft-behring-cvd-policy/).
+The published XML is the fixed submission; subsequent local source edits do not
+change it.
+
 Authors:
 
 - Ben Luca Behring — Skalvar Technologies — behring@skalvar.de — Germany
@@ -17,7 +23,8 @@ Requirements: Ruby, `gem`, `uv`/`uvx`, Python, GNU Make, Node.js, npm, and
 versions, installs the gems into `draft/.gems/`, and runs `xml2rfc` through
 `uvx`; neither tool is installed globally. Transitive dependencies and runtime
 versions are not lockfile-pinned, so the build checks committed outputs rather
-than claiming byte-for-byte reproducibility across environments.
+than claiming byte-for-byte reproducibility across environments. Use Ruby
+3.3.8 and Python 3.12.14 to match the published -01 build.
 
 ```sh
 cd draft
@@ -41,12 +48,18 @@ anchor. Regenerate it only from the canonical source:
 node scripts/check-draft.mjs --write-mapping
 ```
 
-The checker is being updated to validate all five embedded policy examples,
-including the RFC 8792-folded CSAF declaration example, and to trace the
-revision's CSR-001 through CSR-014 alongside existing requirement IDs.
-`make check` has not yet been run for this revision. Historical core-reference
-information in the draft describes the inspected 2026-09 snapshot only; it is
-not evidence of CSAF declaration implementation or interoperability.
+The checker validates all five embedded policy examples, including the RFC
+8792-folded CSAF declaration example, and traces the revision's CSR-001 through
+CSR-014 alongside the existing requirement IDs. The Core-reference check pins
+Web commit `0d7ad38d7751207a8939cd02a854b775f9ccd38c` and explicitly passes the
+current Spec checkout through `CVD_SPEC_DIR`, so the external corpus checks are
+included.
+
+Implementation Status records public TypeScript and native Rust revisions,
+Rust crate version 0.1.1, npm Core version 0.6.0, and the limits of the comparison
+evidence inspected on 30 November 2026. Source revisions, package releases, and
+deployed behavior are separate evidence. See [READINESS.md](READINESS.md) for
+the review record and remaining implementation differences.
 
 No target in this directory publishes, uploads, submits, tags, or pushes the
 Draft.

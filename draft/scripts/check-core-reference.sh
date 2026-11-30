@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-commit=0221629e2bb6702ccc24ddb84fcaf5dc7df87c8d
+commit=0d7ad38d7751207a8939cd02a854b775f9ccd38c
 CDPATH=
 export CDPATH
 spec_repo=$(git -C "$(dirname -- "$0")/../.." rev-parse --show-toplevel)
@@ -19,5 +19,5 @@ git -C "$web_repo" archive "$commit" | tar -x -C "$tmp"
 (
   cd "$tmp"
   npm ci --ignore-scripts --no-audit --no-fund
-  npm run core:test
+  CVD_SPEC_DIR="$spec_repo" npm run core:test
 )
