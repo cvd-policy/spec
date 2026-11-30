@@ -83,7 +83,7 @@ for (const match of source.matchAll(/\{\{([^}]+)\}\}/g)) {
 
 assert.match(source, /^title: Machine-Readable Coordinated Vulnerability Disclosure Policies$/m);
 assert.match(source, /^docname: draft-behring-cvd-policy-01$/m);
-assert.match(source, /^date: 2026-11-08$/m);
+assert.match(source, /^date: 2026-11-30$/m);
 assert.match(source, /^category: std$/m);
 for (const value of [
   "ins: B. L. Behring",
@@ -127,9 +127,12 @@ assert.equal(
   headings.findIndex(({ title }) => title === "Implementation Status") + 1,
   "Implementation Status must immediately precede Security Considerations",
 );
-assert.match(source, /e8b26c05482c2cee9872adcc8fa2fd18b2e53214/);
-assert.match(source, /0221629e2bb6702ccc24ddb84fcaf5dc7df87c8d/);
-assert.match(source, /No\s+implementation or independent interoperability evidence for that declaration\s+is recorded here/);
+assert.match(source, /955f01c67391c832c970661329c7da5fdbf011af/);
+assert.match(source, /0d7ad38d7751207a8939cd02a854b775f9ccd38c/);
+assert.match(source, /885cd3330f087292b216ae50c8df0caff0d82d50/);
+assert.match(source, /7f52cdd94cb914ba894427a7e2999f97f2f75192/);
+assert.match(source, /\{\{CVD-POLICY-RUST\}\}/);
+assert(!/new, unimplemented declaration/.test(source), "Implementation Status must reflect the public CSAF implementations");
 
 for (const pattern of [
   /`testing\.default`/,
